@@ -28,6 +28,9 @@ public class producto {
 	public void setPrecio(double precio) {
 		this.precio = precio < 0 ? 0 : precio;
 	}
+	public void setCategoria(String categoria) {
+		this.categoria = categoria;
+	}
 
 	public double precioFinal() {
 		return precio * (1 - descuento / 100);
